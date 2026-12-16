@@ -1,1 +1,10 @@
-const CACHE='pokercoach-v15';self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./manifest.json','./icon.png'])).then(()=>self.skipWaiting()))});self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&k.startsWith('pokercoach')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});self.addEventListener('fetch',e=>{if(e.request.method==='GET'&&new URL(e.request.url).origin===self.location.origin)e.respondWith(fetch(e.request).catch(()=>caches.match(e.request).then(r=>r||(e.request.mode==='navigate'?caches.match('./index.html'):Response.error()))))});
+const nameBlue='pc-blue-static-21',files=['./index.html','./legacy.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(nameBlue);await cache.addAll(files.map(f=>new Request(new URL(f,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
+self.addEventListener('activate',ev=>ev.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',ev=>{
+ const url=new URL(ev.request.url),base=self.registration.scope;
+ if(ev.request.method!=='GET'||!url.href.startsWith(base))return;
+ let file=url.href.split('?')[0].slice(base.length)||'index.html';
+ if(!files.includes('./'+file))return;
+ ev.respondWith(caches.open(nameBlue).then(async c=>await c.match(new URL(file,base).href)||fetch(ev.request)))
+});
