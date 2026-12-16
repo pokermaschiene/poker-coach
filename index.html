@@ -6,14 +6,22 @@ body{background:radial-gradient(ellipse at 30% 0,#173855,#08121e 70%);min-height
 .seat{width:21%;padding:.55cqw .15cqw;line-height:1.23;background:linear-gradient(#09090b 49%,#292a30 51%,#111118);border-radius:50px;border:.2cqw solid #687383;font-weight:400;font-size:2cqw;box-shadow:0 .45cqw 1cqw #001728a8;color:#fff}.seat span{color:white;font-size:2.1cqw}.out{opacity:.72;width:15%;background:#102239}.out span{font-size:1.75cqw;color:#bacbdb}.hero{width:33%;border:.52cqw solid #abfc37;font-size:2.85cqw;padding:.55cqw 1cqw .7cqw 6cqw;z-index:3}.hero span{font-size:2.9cqw;font-weight:600}.hero:before{content:'♠';display:grid;place-items:center;position:absolute;left:-3%;top:-4%;height:100%;aspect-ratio:1;border-radius:100%;border:.32cqw solid #9de642;background:radial-gradient(#384046,#13141a);color:#92a6b0;font-size:5cqw}.seat:hover{border-color:white}.seat em{position:absolute;background:#09253aeb;top:108%;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:1.85cqw;border-radius:2cqw;padding:.26cqw .9cqw;color:#ffe0a0;font-style:normal}.mid{top:29.5%;pointer-events:none}.pot{background:#031931ba;color:white;padding:.1cqw 1.8cqw;border-radius:5cqw;font-weight:600}.cards{margin:.65cqw auto;gap:.55cqw}.pc{width:10.45cqw;box-shadow:0 .25cqw .6cqw #001931aa;border-radius:.9cqw;display:block}.own{top:57%;pointer-events:none}.own .pc{width:11.4cqw}.own .cards{gap:.4cqw}.chips{display:flex;justify-content:center;align-items:end;gap:.1cqw;margin-top:-1cqw;position:relative}.chip{width:4cqw;height:3.25cqw;border-radius:100%;background:repeating-conic-gradient(var(--col) 0deg 30deg,#fff 30deg 45deg);border:.15cqw solid #151927;box-shadow:0 .3cqw var(--col),0 .5cqw #151722,0 .8cqw var(--col),0 1cqw #0d1117;display:grid;place-items:center}.chip i{background:#fffaf0;color:#282431;border-radius:100%;font:bold 1.6cqw/2.5cqw Arial;width:2.8cqw}.hud{display:grid;grid-template-columns:repeat(4,1fr);position:absolute;bottom:.6%;left:36%;width:28%;padding:.45cqw .9cqw;background:#020609ed;border:0;border-radius:.6cqw;font:normal 2.35cqw/1.26 Consolas,monospace}.hud u{text-decoration:none}.tag{position:absolute;left:2%;bottom:2.5%;font-size:2.1cqw;color:#b8d5ed}.hudmsg{position:absolute;right:2%;bottom:3%;font-size:2cqw;padding:.65cqw 1cqw}.slotbutton{color:#121925;background:#faf5eb;border-radius:50%;padding:0 .35em;font-size:90%}dialog{border:1px solid #6889a1;background:#0b1c2b;color:white;border-radius:15px;width:min(94vw,540px);padding:16px}dialog::backdrop{background:#010710bd}#numbers{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:12px 0}#numbers div{padding:5px 8px;background:#152f44;display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:4px}#numbers b{text-align:right}#numbers small{display:block;font-size:11px}#path{line-height:1.75}#street{color:#b4ed64}#steps button{flex:1;white-space:nowrap}#steps{margin-top:12px}
 @media(max-width:600px){article{padding:5px}.seat{font-size:2.55cqw}.seat span{font-size:2.55cqw}.hero,.hero span{font-size:3cqw}.seat em{font-size:2.25cqw}.hud{font-size:2.85cqw;width:31%;left:34.5%;line-height:1.15}.tag,.hudmsg{font-size:2.5cqw}#steps button{font-size:12px}#meta{font-size:11px}#street{font-size:13px}#pick{flex-basis:100%;order:4}}
 [hidden]{display:none!important}.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}.tools label,.tools a{padding:9px 13px;border-radius:9px;background:#aeea6a;color:#102433;font-weight:600;position:relative;cursor:pointer}.tools input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}.tools a{background:#193952;color:white;text-decoration:none}#start{max-width:620px;margin:6vh auto;padding:clamp(16px,5vw,46px);border:1px solid #32648c;border-radius:24px;background:linear-gradient(140deg,#104878,#0e273b)}#session{font-size:13px;color:#99cfef}#demo{background:#adea67;color:#142d21}#msg{display:block;margin-bottom:12px}
+#choices,#bar,nav,.foot{display:flex;align-items:center;gap:5px}#bar{justify-content:space-between}#choices button{flex:1;padding:10px 2px;background:#224665;color:white}#choices button:disabled:not(.chosen){opacity:.5}#choices .chosen{outline:2px solid currentColor}#feedback{padding:7px;border-radius:8px;background:#071929;border-left:4px solid currentColor;margin:5px 0}.g1,#choices .g1{color:#8bf9ac}.g2,#choices .g2{color:#fff}.g3,#choices .g3{color:#ff8585}#compare{color:#e2ebff;font-size:13px}#next:disabled,#steps{display:none}summary{cursor:pointer;padding:7px 0}#bar button{padding:5px 10px}#record{font-size:12px}
+@media(max-width:820px){
+body.playing:not(.menu) :is(header,.tools,#msg,#session),#title,#hint,#tag,#question,#meta,.playing:not(.menu) #play>.row{display:none}
+main{padding:3px 6px}article,aside{padding:2px 4px;margin:0;border:0;border-radius:7px}#arena{width:min(100%,65svh);margin:1px auto}#bar{height:30px}#street{font-size:12px}#play article>.row{justify-content:center;height:16px}
+#choices button,nav button,.foot button{font-size:14px;min-height:34px;padding:5px 2px}#choices button{min-height:41px}#summary{padding:2px 0;font-size:12px;line-height:16px;max-height:32px;overflow:auto}#feedback{font-size:14px;margin:3px 0;padding:3px 6px}#compare{font-size:12px}
+aside{display:grid;grid-template-columns:1fr auto;gap:1px}aside>*{grid-column:1/-1}#move{grid-row:7;grid-column:1/-1;margin:0}#more{grid-row:8;grid-column:1;font-size:13px}#more[open]{grid-column:1/-1}#more:not([open])~.foot{grid-row:8;grid-column:2}.foot{margin:0;padding:0;border:0}.foot button{font-size:12px;padding:3px 7px}#outcome{font-size:16px}#choices:has(:disabled){display:none}#bar button{font-size:13px;padding:3px 7px}#path{line-height:1.35}#play>.row{flex-wrap:wrap}
+}
+@media(max-width:820px){body.playing footer{display:none}body.playing main{margin:0 auto}#arena{width:min(100%,61svh)}#bar{margin-bottom:2px}#play article{margin-top:0}section{margin:0}#record{font-size:11px}}
 </style>
 <main><header>POKER COACH <small id="offline">Offline-Status wird geprüft</small></header>
 <div class="tools"><label>Import<input id="file" type="file" accept=".json,application/json" disabled></label><select hidden id="sets" aria-label="Turnier auswählen"></select><a href="./legacy.html">Training 1.5</a></div>
 <small id="msg" role="status"></small>
-<div id="start"><div class="eyebrow">MOBILE 2.1  /  HANDANALYSE</div><h1>Dein Tisch ist bereit</h1><p>Tippe auf „Import“ und wähle deine private Turnierdatei im JSON-Format. Die Hände bleiben in diesem Browser.</p><button id="demo">Beispielhand ansehen</button><p><small>Zum Offline-Training zuerst zum Home-Bildschirm hinzufügen. Dann über das neue Symbol öffnen und dort die Datei importieren. Alte Trainingsdateien öffnest du unter „Training 1.5“.</small></p></div>
-<div id="play" hidden><div id="session"></div><h1 id="title"></h1><div class="row"><select id="group" aria-label="Auswahl"><option>Kommentiert</option><option>Alle Hände</option></select><select id="pick" aria-label="Hand"></select><button id="prevh" aria-label="Vorige Hand">‹</button><button id="nexth" aria-label="Nächste Hand">›</button></div>
-<section><article><div class="row"><b id="street"></b><span id="meta"></span></div><div id="arena"></div><div id="steps"></div><nav><button id="prev">Zurück</button><button id="next">Weiter</button></nav></article>
-<aside aria-live="polite"><div class="eyebrow" id="tag"></div><h2 id="question"></h2><div id="path"></div><div id="summary"></div><div id="revealed"></div><div id="coach"></div><div id="outcome"></div><div class="foot"><button id="answer">Erklärung zeigen</button> <button id="listen">Vorlesen</button></div><small id="hint"></small></aside></section>
+<div id="start"><div class="eyebrow">MOBILE 2.2  /  TRAINING</div><h1>Dein Tisch ist bereit</h1><p>Tippe auf „Import“ und wähle deine private Turnierdatei im JSON-Format. Die Hände bleiben in diesem Browser.</p><button id="demo">Beispielhand ansehen</button><p><small>Zum Offline-Training zuerst zum Home-Bildschirm hinzufügen. Dann über das neue Symbol öffnen und dort die Datei importieren. Alte Trainingsdateien öffnest du unter „Training 1.5“.</small></p></div>
+<div id="play" hidden><div id="bar"><button onclick="document.body.classList.toggle('menu')">☰</button><small id="record"></small><button id="again">Üben</button></div><div id="session"></div><h1 id="title"></h1><div class="row"><select id="group" aria-label="Auswahl"><option>Kommentiert</option><option>Alle Hände</option></select><select id="pick" aria-label="Hand"></select><button id="prevh" aria-label="Vorige Hand">‹</button><button id="nexth" aria-label="Nächste Hand">›</button></div>
+<section><article><div class="row"><b id="street"></b><span id="meta"></span></div><div id="arena"></div><div id="steps"></div></article>
+<aside aria-live="polite"><div class="eyebrow" id="tag"></div><h2 id="question"></h2><div id="summary"></div><div id="choices"></div><div id="feedback" hidden><b id="result"></b><div id="compare"></div></div><div id="revealed"></div><details id="more"><summary>Analyse &amp; Verlauf</summary><div id="path"></div><div id="coach"></div><small>Trainingsvorschlag, keine Solver-Auswertung. Nach deiner Wahl folgt der tatsächliche Verlauf.</small></details><div id="outcome"></div><nav id="move"><button id="prev">Zurück</button><button id="next">Weiter</button></nav><div class="foot"><button id="answer">Erklärung zeigen</button> <button id="listen">Vorlesen</button></div><small id="hint"></small></aside></section>
 <footer>Dein Platz ist unten. Alle Beträge in Big Blinds. Stack nach der angezeigten Aktion, vor der Potverteilung. Ausgestiegene Plätze sind abgedunkelt. Die Pot Odds zeigen den direkten Preis eines Calls. Die Einschätzungen beruhen auf der Handhistorie, ohne Solver oder Kopfgeldmodell. Nur fürs Training nach dem Spiel.</footer></div></main>
 <dialog id="statsdlg"><div class="row"><b id="whose"></b><button onclick="$('statsdlg').close()">Schließen</button></div><div id="numbers"></div><small>Aktionen / Gelegenheiten aus früheren Händen dieses Turniers. Unter 20 Gelegenheiten steht „&lt;“, bei Agg%, WTSD und W$SD unter 30. Eigene Berechnung, keine importierten HM3-Werte. Agg% zählt Bets und Raises unter allen Postflop-Aktionen.</small></dialog><script>
 const ranges=[['VPIP',18,28,1],['PFR',13,23],['3Bet',5,10],['Fold 3Bet',45,65,1],['Steal',25,40,1],['Resteal',7,13],['Fold Resteal',45,65,1],['Agg%',25,40],['Fold SB',70,85,1],['Fold BB',45,65,1],['RFI BTN',35,50,1],['RFI SB',30,50,1],['Flop CBet',45,70],['Fold CBet',40,60,1],['WTSD',23,31,1],['W$SD',45,55]];
@@ -52,11 +60,11 @@ $('arena').innerHTML='<div class="felt"></div><div class="mid"><span class="pot"
 const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('de-DE',{maximumFractionDigits:2}),suit={h:'♥',d:'♦',c:'♣',s:'♠'},card=c=>c[0].replace('T','10')+suit[c[1]],hand=cs=>cs.map(card).join(' '),cards=cs=>cs.map(c=>c?'<div class="card '+('hd'.includes(c[1])?'red':'')+'">'+card(c)+'</div>':'<div class="card blank"></div>').join('');
 const street=f=>f.end?'Ergebnis':({0:'Preflop',3:'Flop',4:'Turn',5:'River'})[f.b.length];
 let h,i,show=false;
-function select(n){h=data[n-1];i=$('group').selectedIndex?0:notes[n][1];$('pick').value=n;go(i)}
+function select(n){h=data[n-1];i=0;$('pick').value=n;go(i)}
 function group(){let ids=$('group').selectedIndex?data.map(x=>x.n):featured;$('pick').innerHTML=ids.map(n=>'<option value="'+n+'">Hand '+n+' · '+hand(data[n-1].hs)+' · '+safe(data[n-1].snap[0].p[0].n)+'</option>').join('');select(ids[0])}
 function go(k){window.speechSynthesis?.cancel();i=k;show=false;render()}
 function shift(d){let el=$('pick');select(+el.options[(el.selectedIndex+d+el.length)%el.length].value)}
-function render(){
+function render(){paint();quiz(h.snap[i])} function paint(){
 let f=h.snap[i],p=f.p,bb=v=>fmt(v/h.bb),note=notes[h.n],end=f.end,ask=f.call!==null,m=note?.[i+2],run=!end&&!ask;
 $('title').textContent=note?.[0]||'Hand '+h.n+' · Rückblick';
 $('meta').textContent='Start '+bb(h.stack)+' BB · 1 BB = '+fmt(h.bb)+' Chips';
@@ -101,7 +109,7 @@ function activate(pack){
  $('session').textContent=pack.title;
  $('group').options[0].textContent=featured.length+' erklärt';
  $('group').options[1].textContent='Alle '+data.length+' Hände';
- $('group').selectedIndex=0;
+ $('group').selectedIndex=1;
  $('start').hidden=true;$('play').hidden=false;group()
 }
 let db;
@@ -133,15 +141,61 @@ $('demo').onclick=()=>{
  const players=['BB','UTG','HJ','CO','BTN','SB'].map((n,j)=>({n,s:[2450,3000,3500,2800,3200,2100][j],a:j===4?'Bet 1,5':'',f:j!==0&&j!==4}));
  let f={b:['Qd','8c','5d'],call:150,pot:600,p:players,trace:['Flop','Du · Check','BTN · Bet 1,5'],end:false};
  let g=JSON.parse(JSON.stringify(f));g.end=true;g.trace=['Du · Fold'];g.p[0].f=true;
- activate({format:'pc-blue-1',title:'Beispiel · erfundene Hand',owner:'Du',data:[{n:1,bb:100,hs:['3h','9s'],stack:2650,delta:-200,snap:[f,g]}],historyStats:[players.map(()=>({n:0,v:Array(16).fill([0,0])}))],featured:[1],notes:{1:['Deine Entscheidung am Flop',0,'Ohne Paar und ohne direkten Draw würde ich hier folden.','Die Beispielhand ist beendet. Über „Import“ kannst du deine Hände laden.']}});$('sets').value='';$('msg').textContent=''
+ activate({format:'pc-blue-1',training:{1:['F']},title:'Beispiel · erfundene Hand',owner:'Du',data:[{n:1,bb:100,hs:['3h','9s'],stack:2650,delta:-200,snap:[f,g]}],historyStats:[players.map(()=>({n:0,v:Array(16).fill([0,0])}))],featured:[1],notes:{1:['Deine Entscheidung am Flop',0,'Ohne Paar und ohne direkten Draw würde ich hier folden.','Die Beispielhand ist beendet. Über „Import“ kannst du deine Hände laden.']}});$('sets').value='';$('msg').textContent=''
 };
 if('serviceWorker' in navigator&&location.protocol!=='file:'){
  navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(()=>navigator.serviceWorker.ready).then(async r=>{
- const cache=await caches.open('pc-blue-static-21');
+ const cache=await caches.open('pc-blue-static-22');
  const entries=await Promise.all(['index.html','legacy.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(k=>cache.match(new URL(k,r.scope).href)));
  if(entries.every(Boolean))$('offline').textContent='App offline gespeichert'
  }).catch(()=>{$('offline').textContent='Offline-Start nicht bestätigt'})
 }else $('offline').textContent='Lokale Vorschau'
+
+const labels={F:'Fold',C:'Call',X:'Check',B:'Bet',R:'Raise',A:'All-in'};
+let scores={},retry=null;
+function tally(){
+ let a=Object.values(scores),m=a.filter(x=>x===1).length,b=a.filter(x=>x===2).length;
+ $('record').textContent=m+' passend  ·  '+b+' vertretbar  ·  '+a.filter(x=>x===3).length+' üben';
+ $('again').hidden=!a.includes(3)
+}
+function quiz(f){
+ $('more').open=false;document.body.classList.add('playing');document.body.classList.remove('menu');
+
+ const spot=h.n+'-'+i,rule=opened.training?.[h.n]?.[i],hero=f.p[0],canRaise=hero.s>f.call&&f.p.slice(1).some(q=>!q.f&&q.s>0);
+ let actions=f.call?'FC':'X';
+ if(canRaise)actions+=(f.b.length&&!f.call?'B':'R')+'A';
+ if(hero.s-f.call<h.bb)actions=actions.replace('R','');
+ $('choices').replaceChildren();$('feedback').hidden=true;$('answer').hidden=true;$('next').disabled=f.call!==null;
+ $('title').textContent='Hand '+h.n+' · '+street(f);
+ $('steps').replaceChildren();$('hint').textContent='Jeder Schritt folgt der Originalhand. Bewertet wird die Aktion, ohne Einsatzhöhe.';
+ $('tag').textContent=f.end?'ORIGINALERGEBNIS':f.call===null?'ORIGINALVERLAUF':'DEINE ENTSCHEIDUNG';
+ if(f.call===null)return;
+ $('summary').textContent=(f.trace.slice(-2).join(' · ')||'')+(f.call?'  ·  Call '+fmt(f.call/h.bb)+' BB':'  ·  Check frei');
+ $('question').textContent='Wie spielst du jetzt?';
+ for(let a of actions){
+ let button=document.createElement('button');button.textContent=labels[a]+(a==='C'?' '+fmt(f.call/h.bb)+' BB':'');$('choices').append(button);
+ button.onclick=()=>{
+ window.speechSynthesis?.cancel();
+ let grade=!rule?0:a===rule[0]?1:rule.slice(1).includes(a)?2:3;
+ if(grade){scores[spot]=grade;tally()}
+ for(let b of $('choices').children){b.disabled=true;if(b===button)b.className='chosen g'+grade}
+ let orig=h.snap[i+1].trace.find(x=>x.startsWith('Du '))?.slice(5)||'–';
+ let box=$('feedback');box.hidden=false;box.className='g'+grade;
+ $('result').textContent=['Ohne Bewertung','✓ Richtig nach Trainingsplan','≈ Vertretbare Alternative','× Noch einmal üben'][grade];
+ $('compare').textContent='Dein Zug: '+labels[a]+(rule?'   ·   Empfehlung: '+labels[rule[0]]:'')+'   ·   Damals: '+orig;
+ $('coach').hidden=false;
+ $('coach').textContent=notes[h.n]?.[i+2]||opened.reasons?.[h.n]?.[i]||'Für diese Datei fehlt ein Trainingsplan.';
+ $('next').disabled=false;$('next').textContent='Original weiter ›';$('answer').hidden=false;$('answer').textContent='Neu versuchen';
+ $('feedback').scrollIntoView({block:'nearest'});
+ }
+ }
+}
+$('again').onclick=()=>{let [n,k]=Object.keys(scores).find(key=>scores[key]===3).split('-').map(Number);$('group').selectedIndex=1;group();select(n);go(k)};
+$('answer').onclick=()=>go(i);
+$('next').onclick=()=>{if(i===h.snap.length-1)shift(1);else go(i+1);window.scrollTo(0,0)};
+$('prev').onclick=()=>go(Math.max(0,i-1));
+const oldActivate=activate;
+activate=function(pack){scores={};tally();oldActivate(pack)};
 
 init();
 </script></html>
